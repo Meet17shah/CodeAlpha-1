@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Simple E-commerce Store
 
 A fully functional e-commerce web application with product listings, shopping cart, and order management. Built with Express.js backend, SQLite database, and vanilla HTML/CSS/JavaScript frontend.
